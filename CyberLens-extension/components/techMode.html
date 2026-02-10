@@ -1,0 +1,52 @@
+<div id="techMode">
+
+  <h3>🔐 Tech Mode</h3>
+
+  <!-- WEBSITE INFO -->
+  <div class="card">
+    <h4>🌐 Website Intelligence</h4>
+    <p><b>Domain:</b> <span id="domain">Loading…</span></p>
+    <p><b>IP Address:</b> <span id="ip">Fetching…</span></p>
+    <p><b>Protocol:</b> <span id="protocol">Checking…</span></p>
+    <p><b>Website Build Date:</b> <span id="buildDate">Unknown</span></p>
+  </div>
+
+  <!-- TLS CERT INFO -->
+  <div class="card">
+    <h4>🔐 TLS Certificate</h4>
+    <p><b>Issuer:</b> <span id="issuer">Checking…</span></p>
+    <p><b>Valid From:</b> <span id="validFrom">Checking…</span></p>
+    <p><b>Expiry:</b> <span id="validTo">Checking…</span></p>
+    <p><b>Status:</b> <span class="badge" id="certStatus">Checking…</span></p>
+  </div>
+
+  <!-- SECURITY STACK -->
+  <div class="card">
+    <h4>🛡 Security Stack</h4>
+    <ul class="security-stack" id="securityStack">
+      <li>🔒 HTTPS Enabled <span class="status">Checking…</span></li>
+      <li>🧬 TLS 1.3 Secure <span class="status">Checking…</span></li>
+      <li>📑 Security Headers <span class="status">Checking…</span></li>
+      <li>🍪 Cookie Protection <span class="status">Checking…</span></li>
+      <li>🌐 Domain Intelligence <span class="status">Checking…</span></li>
+      <li>🎣 Phishing Detection <span class="status">Checking…</span></li>
+    </ul>
+  </div>
+
+  <!-- SCORE -->
+  <div class="card secure">
+    <h4>📊 Estimated Security Score</h4>
+    <p><b id="score">Calculating…</b></p>
+  </div>
+
+  <!-- FEEDBACK -->
+  <div class="card">
+    <h4>💬 Security Feedback</h4>
+    <div class="feedback">
+      <button>👍 Safe</button>
+      <button>⚠ Suspicious</button>
+      <button>🚨 Phishing</button>
+    </div>
+  </div>
+
+</div>
